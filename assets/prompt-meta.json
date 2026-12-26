@@ -1,8 +1,10 @@
 {
-  "sha256": "8ae149145f203932aa8053bd80690e03d4bfad01be89de58f06eb69e8fbdd6e0",
-  "bytes": 102499,
-  "chars": 94858,
-  "cli_version": "2.2.5",
-  "captured_at": "2026-11-17T07:39:47Z",
+  "sha256": "2ee93c971f9cfc353b7404c4b79c7d427d44e591bec0bfc5faa199e418a4e5ca",
+  "bytes": 11256,
+  "chars": 11252,
+  "cli_version": "opencode v2.6.7",
+  "captured_at": "2026-12-26T09:23:24Z",
+  "previous_sha256": "8ae149145f203932aa8053bd80690e03d4bfad01be89de58f06eb69e8fbdd6e0",
+  "previous_bytes": 102499,
   "note": "public runner 只存摘要；prompt 全文不在任何仓库，权威副本是网关源码树 tools/opencode_prompt_v2.txt"
 }
